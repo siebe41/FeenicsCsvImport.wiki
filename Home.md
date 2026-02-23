@@ -4,10 +4,10 @@ Welcome to the Feenics CSV Import wiki. This tool bulk-imports people from CSV f
 
 ## Pages
 
-- [User Guide](User-Guide.md) — step-by-step instructions for using the application
-- [CSV Specification](CSV-Specification.md) — detailed format requirements for the import file
-- [Access Level Rules](Access-Level-Rules.md) — how age-based scheduling works
-- [Troubleshooting](Troubleshooting.md) — common errors and how to resolve them
+- [User Guide](https://github.com/siebe41/FeenicsCsvImport/wiki/User-Guide) — step-by-step instructions for using the application
+- [CSV Specification](https://github.com/siebe41/FeenicsCsvImport/wiki/CSV-Specification) — detailed format requirements for the import file
+- [Access Level Rules](https://github.com/siebe41/FeenicsCsvImport/wiki/Access-Level-Rules) — how age-based scheduling works
+- [Troubleshooting](https://github.com/siebe41/FeenicsCsvImport/wiki/Troubleshooting) — common errors and how to resolve them
 
 ## Quick Start
 
