@@ -8,6 +8,7 @@ Welcome to the Feenics CSV Import wiki. This tool bulk-imports people from CSV f
 - [CSV Specification](https://github.com/siebe41/FeenicsCsvImport/wiki/CSV-Specification) — detailed format requirements for the import file
 - [Access Level Rules](https://github.com/siebe41/FeenicsCsvImport/wiki/Access-Level-Rules) — how age-based scheduling works
 - [Badge Listener](https://github.com/siebe41/FeenicsCsvImport/wiki/Badge-Listener) — system-tray badge scanner for desk login check-ins
+- [Troubleshooting](Troubleshooting.md) — common errors and how to resolve them
 
 ## Quick Start
 
