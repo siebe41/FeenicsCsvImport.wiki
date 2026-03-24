@@ -1,16 +1,16 @@
-# Feenics CSV Import — Wiki
+# Feenics CSV Import
 
-Welcome to the Feenics CSV Import wiki. This tool bulk-imports people from CSV files into the Feenics (Acre Security) cloud access control platform and assigns scheduled access levels based on age.
+Welcome to the Feenics CSV Import wiki. This tool suite includes a bulk CSV importer for the Feenics (Acre Security) cloud access control platform and a badge listener for front-desk check-in workflows.
 
 ## Pages
 
-- [User Guide](https://github.com/siebe41/FeenicsCsvImport/wiki/User-Guide) — step-by-step instructions for using the application
-- [CSV Specification](https://github.com/siebe41/FeenicsCsvImport/wiki/CSV-Specification) — detailed format requirements for the import file
-- [Access Level Rules](https://github.com/siebe41/FeenicsCsvImport/wiki/Access-Level-Rules) — how age-based scheduling works
-- [Badge Listener](https://github.com/siebe41/FeenicsCsvImport/wiki/Badge-Listener) — system-tray badge scanner for desk login check-ins
+- [User Guide](User-Guide.md) — step-by-step instructions for the CSV import application
+- [Badge Listener](Badge-Listener.md) — system-tray badge scanner for desk login check-ins
+- [CSV Specification](CSV-Specification.md) — detailed format requirements for the import file
+- [Access Level Rules](Access-Level-Rules.md) — how age-based scheduling works
 - [Troubleshooting](Troubleshooting.md) — common errors and how to resolve them
 
-## Quick Start
+## Quick Start — CSV Import
 
 1. Launch `FeenicsCsvImport.Gui.exe`
 2. Enter your Feenics API credentials (API URL, Instance, Username, Password)
@@ -28,7 +28,6 @@ Welcome to the Feenics CSV Import wiki. This tool bulk-imports people from CSV f
 4. Click **Test Connection** to verify
 5. Click **Save & Encrypt**
 6. Scan a badge — a DESK LOGIN note is posted to the cardholder's profile
-
 
 ## Project Links
 
